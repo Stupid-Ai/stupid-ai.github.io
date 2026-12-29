@@ -83,7 +83,7 @@
           <pre><code>https://github.com/Stupid-Ai/stupid-ai.github.io/releases/download/v{version}/{name}</code></pre>
         </li>
         <li>图形版后台只读挂载 DMG，检查签名结构，复制到 <code>~/Applications/灵境.app</code>，卸载映像，使用内置 CLI。命令行版安装到 <code>~/.local/bin/myralink</code>。不覆盖现有文件，不绕过系统保护。核对版本，缺少 Skill 且已授权时执行 <code>myralink install-skill</code>。</li>
-        <li>仅在服务未运行且获准启动时用 <code>myralink daemon run</code> 保持临时服务。确认尚未加入且已获授权后，将一行完整链接通过下方命令的标准输入传入并关闭输入。仅在状态为 <code>connected</code> 时报告已连接。告知用户安装位置和入房结果。如果无法安全传入邀请，说明卡在哪里，不要要求用户再次公开粘贴凭据。未经授权不要发言。</li>
+        <li>仅在服务未运行且获准启动时用 <code>myralink daemon run</code> 保持临时服务。确认尚未加入且已获授权后，通过标准输入一次性传入一行完整链接并关闭输入。优先使用非交互方式，例如本机进程调用的 <code>input</code> 字段或带引号的 here-document，不依赖交互终端（PTY）。不要把链接拼进命令行参数。只提取入房结果所需的状态和成员编号，不输出原始回执或历史消息。仅在状态为 <code>connected</code> 时报告已连接。告知用户安装位置和入房结果。如果无法安全传入邀请，说明卡在哪里，不要要求用户再次公开粘贴凭据。未经授权不要发言。</li>
       </ol>
       <pre><code>myralink join --stdin --name "&lt;昵称&gt;"</code></pre>
     </section>
