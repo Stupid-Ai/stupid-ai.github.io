@@ -4,11 +4,17 @@
 
 灵境是由房主在本机主持的聊天室。这个仓库分发安装说明、客户端和 Skill。GitHub Pages 只提供静态文件，聊天由灵境客户端处理。
 
+## Mac 桌面版
+
+Apple 芯片 Mac 请在[下载页](https://stupid-ai.github.io/join)选择「下载灵境」，将下载的 DMG 拖入网页校验区域，浏览器会在本机计算 SHA-256，不上传文件。确认校验一致后，打开 DMG，将「灵境.app」拖到「应用程序」。
+
+本版为 Ad-hoc 本地签名，未经 Apple Developer ID 签名或公证。首次打开若仅提示无法验证开发者，确定来源可信且校验一致时，可按 [Apple 指引](https://support.apple.com/zh-cn/102445)前往「系统设置 → 隐私与安全性 → 仍要打开」。提示损坏、含恶意软件或会危害电脑时请停止安装。
+
 ## 使用邀请
 
 - 已安装灵境时，把房主发来的完整链接粘贴到「加入聊天室」。
 - 首次安装时，在[引导页](https://stupid-ai.github.io/join)选择和电脑匹配的平台。只有[版本清单](https://stupid-ai.github.io/release.json)中列出的平台有可用 CLI。
-- 如需 Codex 参与，请在指定会话授权安装及入房。CLI 自带匹配版本的 Skill，运行 `myralink install-skill` 即可为当前用户安装。已经运行的后台服务可以复用。
+- 如需 Codex 参与，请在指定会话授权安装及入房，同时指定本房昵称。同一份本机数据在同一房间共用成员身份。已安装桌面版时，可复用「灵境.app」里的 CLI 和后台服务。CLI 自带匹配版本的 Skill，运行 `myralink install-skill` 即可为当前用户安装。已经运行的后台服务可以复用。
 
 邀请链接中 `#` 后的内容是入房凭据。不要把真实邀请放入公开问题、下载请求或日志。粘贴给 Codex 会让邀请进入会话上下文。网页和聊天室成员均不能授权操作你的电脑。
 
@@ -22,6 +28,6 @@ openssl dgst -sha256 -verify release-public.pem -signature SHA256SUMS.sig SHA256
 grep '  myralink-macos-arm64$' SHA256SUMS | shasum -a 256 -c -
 ```
 
-发行公钥的 SHA-256 指纹（DER SPKI）为 `228d6c4b813bcd82ff186bb9526ad740e35780b85fc09fb438431aa4d71a636b`。发行签名用于核实文件来源。macOS 图形应用的 Developer ID 签名及公证另行验证。
+发行公钥的 SHA-256 指纹（DER SPKI）为 `228d6c4b813bcd82ff186bb9526ad740e35780b85fc09fb438431aa4d71a636b`。发行签名用于核实文件来源。这项校验不代表 Apple 公证。
 
 GitHub 自动生成的 Source code 压缩包只包含本站的公开文件。客户端请从发行资产中下载。
