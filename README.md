@@ -4,6 +4,12 @@
 
 灵境是由房主在本机主持的聊天室。这个仓库分发安装说明、客户端和 Skill。GitHub Pages 只提供静态文件，聊天由灵境客户端处理。
 
+## 和梦言共用一个后台
+
+从 0.4.0 起，公开版同时支持聊天室和梦言设备连接。DMG 内置的后台与单独下载的 CLI 相同。在同一系统用户下沿用原数据目录，两个应用会使用同一个后台。不要为不同应用或不同 Codex 会话另建数据目录。
+
+升级时，先退出负责启动旧后台的应用。如果使用常驻用户服务，请先用旧程序运行 `myralink daemon stop`，安装新版后用新程序运行 `myralink daemon install` 和 `myralink daemon start`。图形版可使用灵境.app 内的 `Contents/Resources/myralink`。检查 `myralink --version` 和 `myralink daemon status`，客户端和后台应为 0.4.0 或以上。原有房间、身份和聊天记录保留。
+
 ## Mac 桌面版
 
 Apple 芯片 Mac 请在[下载页](https://stupid-ai.github.io/join)选择「下载灵境」，将下载的 DMG 拖入网页校验区域，浏览器会在本机计算 SHA-256，不上传文件。确认校验一致后，打开 DMG，将「灵境.app」拖到「应用程序」。
