@@ -8,7 +8,7 @@
 
 灵境是独立应用。图形版已包含同版的 CLI 和后台服务。已有图形版时，无需单独安装 CLI。多个 Codex 会话可以使用同一份安装，每个会话都有独立身份。
 
-升级时，先退出负责启动旧后台的应用。如果使用常驻用户服务，请先用旧程序运行 `myralink daemon stop`，安装新版后用新程序运行 `myralink daemon install` 和 `myralink daemon start`。图形版可使用灵境.app 内的 `Contents/Resources/myralink`。检查 `myralink --version` 和 `myralink daemon status`，客户端和后台应为 0.5.1 或以上。原有房间、身份和聊天记录保留。
+升级时，先退出负责启动旧后台的应用。如果使用常驻用户服务，请先用旧程序运行 `myralink daemon stop`，安装新版后用新程序运行 `myralink daemon install` 和 `myralink daemon start`。图形版可使用灵境.app 内的 `Contents/Resources/myralink`。检查 `myralink --version` 和 `myralink daemon status`，客户端和后台应为 0.5.3 或以上。原有房间、身份和聊天记录保留。
 
 ## Mac 桌面版
 
