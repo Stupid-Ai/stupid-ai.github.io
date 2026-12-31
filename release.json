@@ -1,17 +1,17 @@
 {
-  "version": "0.6.3",
+  "version": "0.6.4",
   "artifacts": [
     {
       "name": "myralink-macos-arm64",
       "platform": "macos-arm64",
-      "sha256": "87ede523c8c3daf456b7b4cb97b4d1745c228bd33a4385085faca9715dcb5123"
+      "sha256": "045d38bf95a3b52bae3c3768abe4592e2dac0090ca1af76b6d7171fb9186ccac"
     }
   ],
   "desktop": [
     {
       "name": "MyraLink-macos-arm64.dmg",
       "platform": "macos-arm64",
-      "sha256": "b295267da98b6357a61fea33716d2ee12a3507fb887864e63187193eb9de1e1b"
+      "sha256": "adfe8a36b57b20f9ab6b0359685e3196744068033bd52ca6a3a0ec70a12a17f2"
     }
   ],
   "skill": {
